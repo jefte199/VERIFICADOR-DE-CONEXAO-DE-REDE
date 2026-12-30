@@ -12,6 +12,8 @@ Script em **Batch (`.bat`)** desenvolvido para monitorar rapidamente a conectivi
 * **Feedback Visual Imediato:** Exibe no terminal o status de cada IP (`[OK] CONECTADO` ou `[ERRO] DESCONECTADO`) e altera a cor da janela (verde para sucesso total, vermelho caso haja alguma falha).
 ![Print do sistema em caso erro](./assets/error.PNG)
 
+* **Pagina de filtro:** foi adicionado uma pagina simples em html e javascript para filtrar as falhas por data ou por loja.![Print do sistema web: filtro](./assets/filter.PNG)
+
 * **Log Automático de Erros:** Caso algum terminal esteja offline, o script cria/atualiza o arquivo `relatorio_erros.txt` com data, hora, nome da loja e o IP desconectado.
 * **Suporte a UTF-8:** Configurado com `chcp 65001` para evitar problemas de acentuação no prompt do Windows.
 
