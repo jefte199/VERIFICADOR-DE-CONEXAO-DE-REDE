@@ -7,10 +7,10 @@ Script em **Batch (`.bat`)** desenvolvido para monitorar rapidamente a conectivi
 ## 📋 Funcionalidades
 
 * **Menu Interativo:** Permite testar uma filial específica ou rodar a verificação em todas as lojas de uma só vez.
-![Print do sistema funcionando](./assets/menu.png)
+![Print do sistema funcionando](./assets/menu.PNG)
 
 * **Feedback Visual Imediato:** Exibe no terminal o status de cada IP (`[OK] CONECTADO` ou `[ERRO] DESCONECTADO`) e altera a cor da janela (verde para sucesso total, vermelho caso haja alguma falha).
-![Print do sistema em caso erro](./assets/error.png)
+![Print do sistema em caso erro](./assets/error.PNG)
 
 * **Log Automático de Erros:** Caso algum terminal esteja offline, o script cria/atualiza o arquivo `relatorio_erros.txt` com data, hora, nome da loja e o IP desconectado.
 * **Suporte a UTF-8:** Configurado com `chcp 65001` para evitar problemas de acentuação no prompt do Windows.
